@@ -1,4 +1,4 @@
-package com.ecommerce_project.Ecommerce;
+package com.ecommerce_project.ecommerce;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
