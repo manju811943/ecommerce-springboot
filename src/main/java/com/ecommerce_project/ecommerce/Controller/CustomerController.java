@@ -40,6 +40,7 @@ public class CustomerController {
                 .build();
 
         quartzScheduler.scheduleJob(jobDetail, trigger);
+        System.out.println("fixed!");
         return "Email job scheduled!";
     }
 
